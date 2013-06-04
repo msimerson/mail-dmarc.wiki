@@ -1,5 +1,8 @@
 Welcome to the mail-dmarc wiki!
 
+* [What is DMARC?](#what-is-dmarc)
+* [How does DMARC work?](#how-does-dmarc-work)
+
 ## What is DMARC?
 
 DMARC is a protocol for exchanging authentication information and policies among mail servers.
