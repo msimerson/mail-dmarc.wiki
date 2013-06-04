@@ -1,8 +1,53 @@
 Welcome to the mail-dmarc wiki!
 
+## What is DMARC?
+
+DMARC is a protocol for exchanging authentication information and policies among mail servers.
+
+DMARC benefits domain owners by preventing others from impersonating them. A domain owner can reliably tell other mail servers that "it it doesn't originate from this list of servers (SPF) and it is not signed (DKIM), then reject it!" DMARC also provides domain owners with a means to receive feedback and determine that their policies are working as desired.
+
+DMARC benefits mail server operators by providing them with an extremely reliable (as opposed to DKIM or SPF, which both have reliability issues when used independently) means to block forged emails. Is that message really from PayPal, Chase, Gmail, or Facebook? Since those organizations, and many more, publish DMARC policies, operators have a definitive means to know.
+
+## How does DMARC work?
+
+From the DMARC Draft: "DMARC operates as a policy layer atop DKIM and SPF. These technologies are the building blocks of DMARC as each is widely deployed, supported by mature tools, and is readily available to both senders and receivers. They are complementary, as each is resilient to many of the failure modes of the other."
+
+## Protect a domain with DMARC
+
+For details on these steps, see [Section 10 of the draft: Domain Owner Actions](http://tools.ietf.org/html/draft-kucherawy-dmarc-base-00#section-10)
+
+    1. Deploy DKIM & SPF
+    2. Ensure identifier alignment.
+    3. Publish a "monitor" record, ask for data reports
+    4. Roll policies from monitor to reject
+
+## How do I validate messages with DMARC?
+
+    1. install Mail::DMARC
+
+    2. process messages through DMARC
+
+        a. With the [Qpsmtpd DMARC plugin](https://github.com/qpsmtpd-dev/qpsmtpd-dev/blob/master/plugins/dmarc)
+        b. With a SpamAssassin rule?
+        c. other ideas here...
+
+## Where can I find more information on DMARC?
+
+http://www.dmarc.org/
+
+http://dmarcian.com
+
+Mar 31, 2013 Draft: https://datatracker.ietf.org/doc/draft-kucherawy-dmarc-base/
+
+Mar 30, 2012 Draft: http://www.dmarc.org/draft-dmarc-base-00-02.txt
+
+https://github.com/qpsmtpd-dev/qpsmtpd-dev/wiki/DMARC-FAQ
+
+
+
 # Is anybody using DMARC yet?
 
-DMARC is used by email senders and email receivers, for different reasons:
+DMARC is used by email senders and receivers, for different reasons:
 
 ### Email Senders 
 
@@ -36,7 +81,7 @@ I wrote this DMARC plugin because a handful of spammers in China were sending sp
 
 2013.04: google.com.
 
-At present, google.com is the most commonly forged DMARC protected domain. Based on my log files, nobody else comes close. 
+At present, google.com is the most commonly forged DMARC protected domain. Based on log files I've witnessed, nobody else comes close. 
 
 It seems that if I were at Google, and I were charged with reducing phishing and email abuse, the single greatest contribution they could make would be writing and publishing a set of milters, plugins, and patches for Sendmail, Postfix, and Qmail that implement SPF, DKIM, and DMARC in a unified sensible fashion.
 
