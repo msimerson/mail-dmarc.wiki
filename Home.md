@@ -5,7 +5,8 @@ Welcome to the mail-dmarc wiki!
 * [How do I protect a domain with DMARC?](https://github.com/msimerson/mail-dmarc/wiki#how-do-i-protect-a-domain-with-dmarc)
 * [How do I validate messages with DMARC?](https://github.com/msimerson/mail-dmarc/wiki#how-do-i-protect-a-domain-with-dmarc)
 * [Who is using DMARC?](https://github.com/msimerson/mail-dmarc/wiki#who-is-using-dmarc)
-* [What domain gets the most forged email?](what-domain-gets-the-most-forged-email?)
+* [What domain gets the most forged email?](https://github.com/msimerson/mail-dmarc/wiki#what-domain-gets-the-most-forged-email)
+* [Can I buy DMARC for my email?](https://github.com/msimerson/mail-dmarc/wiki#can-i-buy-dmarc-for-my-email)
 * [Where can I find more information?](https://github.com/msimerson/mail-dmarc/wiki#where-can-i-find-more-information-on-dmarc)
 
 ## What is DMARC?
