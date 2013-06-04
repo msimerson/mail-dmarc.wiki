@@ -4,6 +4,7 @@ Welcome to the mail-dmarc wiki!
 * [How does DMARC work?](https://github.com/msimerson/mail-dmarc/wiki#how-does-dmarc-work)
 * [How do I protect a domain with DMARC?](https://github.com/msimerson/mail-dmarc/wiki#how-do-i-protect-a-domain-with-dmarc)
 * [How do I validate messages with DMARC?](https://github.com/msimerson/mail-dmarc/wiki#how-do-i-protect-a-domain-with-dmarc)
+* [Where can I find more information?](https://github.com/msimerson/mail-dmarc/wiki#where-can-i-find-more-information-on-dmarc)
 
 ## What is DMARC?
 
@@ -35,20 +36,6 @@ For details on these steps, see [Section 10 of the draft: Domain Owner Actions](
         a. With the [Qpsmtpd DMARC plugin](https://github.com/qpsmtpd-dev/qpsmtpd-dev/blob/master/plugins/dmarc)
         b. With a SpamAssassin rule?
         c. other ideas here...
-
-## Where can I find more information on DMARC?
-
-http://www.dmarc.org/
-
-http://dmarcian.com
-
-Mar 31, 2013 Draft: https://datatracker.ietf.org/doc/draft-kucherawy-dmarc-base/
-
-Mar 30, 2012 Draft: http://www.dmarc.org/draft-dmarc-base-00-02.txt
-
-https://github.com/qpsmtpd-dev/qpsmtpd-dev/wiki/DMARC-FAQ
-
-
 
 # Is anybody using DMARC yet?
 
@@ -103,3 +90,16 @@ Interestingly enough, several of the most popular brands are outsourcing their D
 As of April 24, 2013, I have received DMARC reports from these organizations: google.com, Microsoft Corp., Yahoo! Inc., AOL, Comcast.net, linkedin.com, 163.com, and 127.com.
 
 ***
+
+# Where can I find more information on DMARC?
+
+http://www.dmarc.org/
+
+http://dmarcian.com
+
+Mar 31, 2013 Draft: https://datatracker.ietf.org/doc/draft-kucherawy-dmarc-base/
+
+Mar 30, 2012 Draft: http://www.dmarc.org/draft-dmarc-base-00-02.txt
+
+https://github.com/qpsmtpd-dev/qpsmtpd-dev/wiki/DMARC-FAQ
+
