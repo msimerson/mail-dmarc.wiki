@@ -2,6 +2,8 @@ Welcome to the mail-dmarc wiki!
 
 * [What is DMARC?](#what-is-dmarc)
 * [How does DMARC work?](#how-does-dmarc-work)
+* [How do I protect a domain with DMARC?](#how-do-i-protect-a-domain-with-dmarc)
+* [How do I validate messages with DMARC?](#how-do-i-validate-messages-with-dmarc)
 
 ## What is DMARC?
 
@@ -15,7 +17,7 @@ DMARC benefits mail server operators by providing them with an extremely reliabl
 
 From the DMARC Draft: "DMARC operates as a policy layer atop DKIM and SPF. These technologies are the building blocks of DMARC as each is widely deployed, supported by mature tools, and is readily available to both senders and receivers. They are complementary, as each is resilient to many of the failure modes of the other."
 
-## Protect a domain with DMARC
+## How do I protect a domain with DMARC?
 
 For details on these steps, see [Section 10 of the draft: Domain Owner Actions](http://tools.ietf.org/html/draft-kucherawy-dmarc-base-00#section-10)
 
