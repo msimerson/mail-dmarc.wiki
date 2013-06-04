@@ -4,6 +4,8 @@ Welcome to the mail-dmarc wiki!
 * [How does DMARC work?](https://github.com/msimerson/mail-dmarc/wiki#how-does-dmarc-work)
 * [How do I protect a domain with DMARC?](https://github.com/msimerson/mail-dmarc/wiki#how-do-i-protect-a-domain-with-dmarc)
 * [How do I validate messages with DMARC?](https://github.com/msimerson/mail-dmarc/wiki#how-do-i-protect-a-domain-with-dmarc)
+* [Who is using DMARC?](https://github.com/msimerson/mail-dmarc/wiki#who-is-using-dmarc)
+* [What domain gets the most forged email?](what-domain-gets-the-most-forged-email?)
 * [Where can I find more information?](https://github.com/msimerson/mail-dmarc/wiki#where-can-i-find-more-information-on-dmarc)
 
 ## What is DMARC?
@@ -37,7 +39,7 @@ For details on these steps, see [Section 10 of the draft: Domain Owner Actions](
         b. With a SpamAssassin rule?
         c. other ideas here...
 
-# Is anybody using DMARC yet?
+# Who is using DMARC?
 
 DMARC is used by email senders and receivers, for different reasons:
 
@@ -67,9 +69,7 @@ DMARC is so close to 100% reliable that we can safely use it to reject invalid m
 
 I wrote this DMARC plugin because a handful of spammers in China were sending spam from my @tnpi.net domain. Despite having strict SPF records published, I was getting the bounces from well known mailers like Gmail and Yahoo. I learned of DMARC, [hacked DKIM signing into my DKIM plugin](https://github.com/qpsmtpd-dev/qpsmtpd-dev/commit/b8df80d3), and published DMARC records. Within a day, I ceased getting bounce messages and instead get DMARC reports of the messages that Google, Yahoo, Microsoft, and AOL blocked on my behalf.
 
-***
-
-# What domain gets the most forged email today?
+# What domain gets the most forged email?
 
 2013.04: google.com.
 
@@ -77,19 +77,16 @@ At present, google.com is the most commonly forged DMARC protected domain. Based
 
 It seems that if I were at Google, and I were charged with reducing phishing and email abuse, the single greatest contribution they could make would be writing and publishing a set of milters, plugins, and patches for Sendmail, Postfix, and Qmail that implement SPF, DKIM, and DMARC in a unified sensible fashion.
 
-***
 
 # Can I buy DMARC for my email?
 
 Interestingly enough, several of the most popular brands are outsourcing their DMARC management (or perhaps more accurately, their "outbound email authentication") to agari.com and returnpath.net. The most technical companies (Google, Amazon) appear to be managing it themselves. 
 
-***
 
 # Who sends DMARC reports?
 
 As of April 24, 2013, I have received DMARC reports from these organizations: google.com, Microsoft Corp., Yahoo! Inc., AOL, Comcast.net, linkedin.com, 163.com, and 127.com.
 
-***
 
 # Where can I find more information on DMARC?
 
@@ -102,4 +99,3 @@ Mar 31, 2013 Draft: https://datatracker.ietf.org/doc/draft-kucherawy-dmarc-base/
 Mar 30, 2012 Draft: http://www.dmarc.org/draft-dmarc-base-00-02.txt
 
 https://github.com/qpsmtpd-dev/qpsmtpd-dev/wiki/DMARC-FAQ
-
