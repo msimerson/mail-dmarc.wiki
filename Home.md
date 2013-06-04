@@ -7,6 +7,7 @@ Welcome to the mail-dmarc wiki!
 * [Who is using DMARC?](https://github.com/msimerson/mail-dmarc/wiki#who-is-using-dmarc)
 * [What domain gets the most forged email?](https://github.com/msimerson/mail-dmarc/wiki#what-domain-gets-the-most-forged-email)
 * [Can I buy DMARC for my email?](https://github.com/msimerson/mail-dmarc/wiki#can-i-buy-dmarc-for-my-email)
+* [Who sends DMARC reports?](https://github.com/msimerson/mail-dmarc/wiki#who-sends-dmarc-reports)
 * [Where can I find more information?](https://github.com/msimerson/mail-dmarc/wiki#where-can-i-find-more-information-on-dmarc)
 
 ## What is DMARC?
