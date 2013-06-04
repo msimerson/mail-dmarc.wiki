@@ -1,9 +1,9 @@
 Welcome to the mail-dmarc wiki!
 
-* [What is DMARC?](#what-is-dmarc)
-* [How does DMARC work?](#how-does-dmarc-work)
-* [How do I protect a domain with DMARC?](#how-do-i-protect-a-domain-with-dmarc)
-* [How do I validate messages with DMARC?](#how-do-i-validate-messages-with-dmarc)
+* [What is DMARC?](#wiki-what-is-dmarc)
+* [How does DMARC work?](#wiki-how-does-dmarc-work)
+* [How do I protect a domain with DMARC?](#wiki-how-do-i-protect-a-domain-with-dmarc)
+* [How do I validate messages with DMARC?](#wiki-how-do-i-validate-messages-with-dmarc)
 
 ## What is DMARC?
 
