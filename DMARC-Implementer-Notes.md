@@ -13,3 +13,19 @@ Reports from junc.org have mis-labeled the 'identifiers' section as 'identities'
 ## Invalid SPF result
 
 Reports from ivenue.com arrive with /auth_results/spf/result=unknown. Unknown is not a valid SPF result.
+
+# Gzip -vs- Zip compression
+
+The 2012 and prior drafts specified zip compression. The 2013 draft specifies gzip compression. More details are available [in this mailing list thread](http://www.dmarc.org/pipermail/dmarc-discuss/2013-May/001954.html). Mail::DMARC sends reports in gzip format, and may be the only implementation to do so:
+
+    To: dmarc-feedback@theartfarm.com
+    Date: June 4, 2013 6:12AM
+    Subject: DMARC support for ingesting gzip'd files
+ 
+    Thanks dmarc-feedback@theartfarm.com!
+
+    We just rolled out importing of gzip'd DMARC XML, as you're the first
+    to send files this way.  Everyone else has been sending via ZIP (not gzip)!
+
+    Well done!
+    The dmarcian.com crew
