@@ -1,8 +1,8 @@
 A DMARC implementer might decide that a good data model to use is the XSD schema included in the DMARC spec. If one validates against that specification, they should be aware of the following data errors observed in the wild:
 
-# Missing <record> section
+# Missing record section
 
-From June 06 to ..., Microsoft has been sending out DMARC reports with missing <record> sections.
+From June 06 to ..., Microsoft has been sending out DMARC reports with missing *record* sections.
 
 # Mis-labeled XML tags
 
