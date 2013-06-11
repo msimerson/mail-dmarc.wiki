@@ -1,4 +1,4 @@
-A DMARC implementer might decide that a good data model to use is the XSD schema included in the DMARC spec. If another implementer were to implement and validate their data using that specification, they should be aware of the following:
+A DMARC implementer might decide that a good data model to use is the XSD schema included in the DMARC spec. If one validates against that specification, they should be aware of the following data errors observed in the wild:
 
 # Missing <record> section
 
