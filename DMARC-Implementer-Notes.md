@@ -16,7 +16,7 @@ Reports from ivenue.com arrive with /auth_results/spf/result=unknown. Unknown is
 
 # Gzip -vs- Zip compression
 
-The 2012 and prior drafts specified zip compression. The 2013 draft specifies gzip compression. More details are available [in this mailing list thread](http://www.dmarc.org/pipermail/dmarc-discuss/2013-May/001954.html). Mail::DMARC sends reports in gzip format, and may be the only implementation to do so:
+The 2012 and prior drafts specified zip compression. The 2013 draft specifies gzip compression. More details are available [in this mailing list thread](http://www.dmarc.org/pipermail/dmarc-discuss/2013-May/001954.html). Mail::DMARC receives reports in both formats and sends reports in gzip format. Mail::DMARC may be the only implementation to send in gzip format:
 
     To: dmarc-feedback@theartfarm.com
     Date: June 4, 2013 6:12AM
@@ -29,3 +29,5 @@ The 2012 and prior drafts specified zip compression. The 2013 draft specifies gz
 
     Well done!
     The dmarcian.com crew
+
+As of June 10th, I have yet to receive a gzip report.
