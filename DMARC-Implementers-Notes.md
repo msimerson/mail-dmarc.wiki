@@ -10,5 +10,5 @@ Reports from junc.org have mis-labeled the 'identifiers' section as 'identities'
 
 # Invalid SPF result
 
-Reports from ivenue.com arrive with a SPF result=unknown, which is an invalid type.
+Reports from ivenue.com arrive with /auth_results/spf/result=unknown. Unknown is not a valid SPF result.
 
