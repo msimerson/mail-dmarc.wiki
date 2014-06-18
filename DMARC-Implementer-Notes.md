@@ -4,7 +4,7 @@ A DMARC implementer might decide that a good data model to use is the XSD schema
 
 ## Missing record section
 
-From June 06 to ..., Microsoft has been sending out DMARC reports with missing *record* sections.
+From June 06, 2013 until ..., Microsoft has been sending out DMARC reports with missing *record* sections.
 
 ## Mis-labeled XML tags
 
