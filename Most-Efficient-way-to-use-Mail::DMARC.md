@@ -1,0 +1,1 @@
+Included in Mail::DMARC is bin/dmarc_httpd. It accepts JSON requests via HTTP, performs the DMARC validation and returns the answer. If there is more than a single connection per second, this is considerably more efficient than starting up Mail::DMARC for each connection.
