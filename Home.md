@@ -37,7 +37,7 @@ For details on these steps, see [Section 10 of the draft: Domain Owner Actions](
 
     2. process messages through DMARC
 
-        a. With the [Qpsmtpd DMARC plugin](https://github.com/qpsmtpd-dev/qpsmtpd-dev/blob/master/plugins/dmarc)
+        a. With the [Qpsmtpd DMARC plugin](https://github.com/smtpd/qpsmtpd/blob/master/plugins/dmarc)
         b. With a SpamAssassin rule?
         c. other ideas here...
 
