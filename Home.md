@@ -92,12 +92,6 @@ As of April 24, 2013, I have received DMARC reports from these organizations: go
 
 # Where can I find more information on DMARC?
 
-http://www.dmarc.org/
-
-http://dmarcian.com
-
-Mar 31, 2013 Draft: https://datatracker.ietf.org/doc/draft-kucherawy-dmarc-base/
-
-Mar 30, 2012 Draft: http://www.dmarc.org/draft-dmarc-base-00-02.txt
-
-https://github.com/qpsmtpd-dev/qpsmtpd-dev/wiki/DMARC-FAQ
+- http://www.dmarc.org/
+- http://dmarcian.com
+- [RFC 7489](https://tools.ietf.org/html/rfc7489)
