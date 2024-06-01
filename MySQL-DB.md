@@ -3,6 +3,8 @@
 Notes:
 
 - change `mail_dmarc` to the name of the MySQL database you are using.
+- the varchar column need to be widened to support the potential 4-byte width of unicode characters.
+
 
 ```sql
 USE mail_dmarc;
