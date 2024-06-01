@@ -1,0 +1,20 @@
+### 2024 MySQL table update
+
+```sql
+ALTER DATABASE mail_dmarc CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+
+ALTER TABLE author CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+ALTER TABLE domain CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+ALTER TABLE report_error CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+
+ALTER TABLE author,
+  MODIFY `org_name` varchar(1012) NOT NULL DEFAULT '',
+  MODIFY `email` varchar(1020) DEFAULT NULL,
+  MODIFY `extra_contact` varchar(1020) DEFAULT NULL;
+
+ALTER TABLE domain,
+  MODIFY domain VARCHAR 1012 NOT NULL DEFAULT '';
+
+ALTER TABLE report_error,
+  MODIFY error VARCHAR 1020 NOT NULL DEFAULT '';
+```
