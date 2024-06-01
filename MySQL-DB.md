@@ -1,4 +1,4 @@
-### 2024 MySQL table update
+### 2024 MySQL schema updates
 
 Notes:
 
